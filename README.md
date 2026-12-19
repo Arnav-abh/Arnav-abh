@@ -1,16 +1,18 @@
-## Hi there 👋
+# Hi, I'm Arnav 👋
 
-<!--
-**Arnav-abh/Arnav-abh** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+CSE undergrad at **MNIT Jaipur** (Batch of 2030), learning competitive programming and quantitative problem solving.
 
-Here are some ideas to get you started:
+## What I'm working on right now
+- C++ and the STL
+- Data structures and algorithms
+- Probability and statistics
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Coding profiles
+- [Codeforces](https://codeforces.com/profile/Arnav_abh)
+- [LeetCode](https://leetcode.com/u/Arnav_abh/)
+- [CodeChef](https://www.codechef.com/users/arnav_abh)
+
+## Goals
+Reach Candidate Master on Codeforces and build a strong base in math and C++ for quantitative finance.
+
+📫 arnav.aggarwal.abh@gmail.com
